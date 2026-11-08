@@ -1,0 +1,64 @@
+@import '../../styles/variables.css';
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 600;
+  background-color: var(--color-accent);
+  color: var(--color-bg-card);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.status:hover {
+  transform: scale(1.05);
+}
+
+.status-circle {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* Status group for selection */
+.status-group {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.status-button {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-pill);
+  border: 2px solid transparent;
+  background-color: var(--color-accent);
+  color: var(--color-bg-card);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.status-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.status-button.active {
+  border-color: var(--color-text);
+  box-shadow: 0 0 0 2px rgba(240, 195, 142, 0.2);
+}
+
+.status-dot {
+  width: 12px;
+  height: 12px;  border-radius: 50%;
+}
+
+/* color variations handled inline via style */

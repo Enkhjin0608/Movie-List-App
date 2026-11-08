@@ -1,0 +1,23 @@
+:root {
+  /* Main Colors */
+  --color-bg-main: #48426D;
+  --color-bg-card: #312C51;
+  --color-accent: #F0C38E;
+  --color-text: #F8EFD4;
+  
+  /* Shadows */
+  --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.3);
+  
+  /* Border Radius */
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 20px;
+  
+  /* Spacing */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+}

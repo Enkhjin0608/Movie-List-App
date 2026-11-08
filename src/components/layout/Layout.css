@@ -1,0 +1,12 @@
+@import '../../styles/variables.css';
+
+.layout {
+  background-color: var(--color-bg-main);
+  min-height: 100vh;
+}
+
+.layout-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-xl);
+}

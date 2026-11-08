@@ -1,0 +1,79 @@
+@import '../../styles/variables.css';
+
+.navbar {
+  background-color: var(--color-bg-card);
+  padding: var(--spacing-lg) 0;
+  border-bottom: 1px solid rgba(240, 195, 142, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-xl);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-home {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.home-arrow {
+  width: 20px;
+  height: 20px;
+  color: var(--color-accent);
+}
+
+.navbar-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-accent);
+  margin: 0;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.navbar-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  padding: 4px;
+}
+
+.navbar-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.navbar-icon:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .navbar-content {
+    padding: 0 var(--spacing-lg);
+  }
+
+  .navbar-title {
+    font-size: 20px;
+  }
+}

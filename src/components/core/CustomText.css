@@ -1,0 +1,30 @@
+@import '../../styles/variables.css';
+
+.custom-text {
+  color: var(--color-text);
+}
+
+.custom-text-small {
+  font-size: 12px;
+}
+
+.custom-text-medium {
+  font-size: 16px;
+}
+
+.custom-text-large {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.custom-text-text {
+  color: var(--color-text);
+}
+
+.custom-text-accent {
+  color: var(--color-accent);
+}
+
+.custom-text-muted {
+  color: #c9bba6;
+}

@@ -1,0 +1,19 @@
+@import '../../styles/variables.css';
+
+.custom-input {
+  background-color: var(--color-accent);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: 14px;
+  color: var(--color-bg-card);
+}
+
+.custom-input::placeholder {
+  color: #d4a574;
+}
+
+.custom-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(240, 195, 142, 0.2);
+}

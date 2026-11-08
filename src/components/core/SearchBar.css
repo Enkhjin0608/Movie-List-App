@@ -1,0 +1,36 @@
+@import '../../styles/variables.css';
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  background-color: var(--color-accent);
+  border-radius: var(--radius-pill);
+  padding: var(--spacing-sm) var(--spacing-md);
+  width: 100%;
+  max-width: 400px;
+}
+
+.search-bar .custom-input {
+  background: none;
+  border: none;
+  padding: 0;
+  width: 100%;
+  color: var(--color-bg-card);
+}
+
+.search-bar .custom-input::placeholder {
+  color: #d4a574;
+}
+
+.search-bar .custom-input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.search-icon {
+  width: 18px;
+  height: 18px;
+  fill: var(--color-bg-card);
+  stroke: var(--color-bg-card);
+}
